@@ -1,0 +1,7 @@
+﻿Protein.Group,Protein.Names,Genes,First.Protein.Description,UT1,KM1,UT2,KM2,KM3,KM4,KM5,KM6,UT3,KM7,UT4,UT5,UT6,UT7,UT8,KM8,UT9
+,,,,Cancer,Healthy,Cancer,Healthy,Healthy,Healthy,Healthy,Healthy,Cancer,Healthy,Cancer,Cancer,Cancer,Cancer,Cancer,Healthy,Cancer
+ID,Name,Name,Description,"3,68E+12","4,52E+13","1,99E+12","3,77E+13","5,36E+12","1,90E+13","2,84E+12","8,86E+13","2,04E+13","2,94E+13","2,76E+13","2,08E+13","3,53E+12","1,44E+13","8,46E+12","5,53E+13","4,96E+13"
+ID,Name,Name,Description,"6,53E+11","5,95E+11","6,62E+11","6,77E+11","7,25E+11","4,12E+11","7,92E+11","4,99E+11","1,58E+12","7,07E+11","4,96E+11","5,54E+11","8,30E+11","7,74E+11","4,18E+11","5,64E+11","3,96E+11"
+ID,Name,Name,Description,"5,37E+11","3,30E+12","1,03E+12","3,36E+12","1,21E+13","4,15E+11","4,66E+12","1,06E+12","4,61E+12","3,76E+12","2,03E+12","4,69E+12","7,30E+12","4,94E+11",,"1,44E+13","5,27E+12"
+ID,Name,Name,Description,"1,58E+11",,"1,27E+11",,,890996,,,532709,,,,721624,"1,38E+11",,"1,23E+11",582020
+ID,Name,Name,Description,,587402,,"1,01E+11",,,471083,,327327,,,,560355,515757,563744,509105,
